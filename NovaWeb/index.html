@@ -8,12 +8,16 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="product-nova-texture">
-<div class="page" style="width:100%;box-sizing:border-box;background:#fbfaf7;color:#1d1b17;font-family:'Manrope','Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.6">
+<div class="page" style="width:100%;box-sizing:border-box;background:#fbfaf7;color:#080806;font-family:'Manrope','Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.6">
 
-<header class="site-header"><div class="header-inner"><div class="brand-logo" role="img" aria-label="Ehsan Nova Paints - Premium Quality Paints"></div></div></header>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand-logo" href="#home" aria-label="Ehsan Nova Paints - Go to home"></a>
+  </div>
+</header>
 
 
-<section class="pd-hero">
+<section class="pd-hero" id="home">
   <div class="pd-in pd-hero-in">
     <div>
       <p class="pd-eyebrow">Texture finish</p>
@@ -175,17 +179,63 @@
   </div>
 </section>
 
-
-
-
+<section class="contact-section" id="contact">
+  <div class="pd-in">
+    <div class="contact-heading">
+      <p class="pd-kicker">Contact us</p>
+      <h2 class="pd-h2">Start your <span class="hl">project with us</span></h2>
+      <p class="pd-lead">Share your details and our team will get back to you.</p>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <div class="form-field">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="form-field">
+        <label for="contact-phone">Number</label>
+        <input id="contact-phone" name="phone" type="tel" autocomplete="tel" required>
+      </div>
+      <div class="form-field">
+        <label for="contact-city">City</label>
+        <input id="contact-city" name="city" type="text" autocomplete="address-level2" required>
+      </div>
+      <div class="form-field form-message">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+      </div>
+      <button class="contact-submit" type="submit">Send query</button>
+    </form>
+  </div>
+</section>
 
 <footer class="simple-footer"><div class="brand-logo" role="img" aria-label="Ehsan Nova Paints - Premium Quality Paints"></div><span>Nova Texture</span></footer>
 
-<a class="whatsapp-float" href="https://wa.link/6fybmw" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+<a class="whatsapp-float" href="https://wa.me/923317453319" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
     <path d="M16.04 3C8.86 3 3.02 8.82 3.02 15.98c0 2.3.61 4.54 1.77 6.51L3 29l6.7-1.75a13.1 13.1 0 0 0 6.33 1.62h.01c7.17 0 13.01-5.83 13.02-13 0-3.47-1.36-6.73-3.82-9.19A12.94 12.94 0 0 0 16.04 3zm0 23.66h-.01c-1.92 0-3.8-.52-5.43-1.5l-.39-.23-3.98 1.04 1.06-3.88-.25-.4a10.77 10.77 0 0 1-1.66-5.71c0-5.9 4.8-10.69 10.7-10.69 2.86 0 5.54 1.11 7.56 3.14a10.62 10.62 0 0 1 3.13 7.57c0 5.9-4.8 10.7-10.73 10.7zm5.87-8.02c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.58-1.6-.95-.84-1.6-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.49-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.33c.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.54.27-.75.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37z"/>
   </svg>
 </a>
+
+<div class="thanks-modal" id="thanks-modal" role="dialog" aria-modal="true" aria-labelledby="thanks-title" aria-hidden="true">
+  <div class="thanks-modal-card">
+    <button class="thanks-modal-close" type="button" aria-label="Close thank you message">&times;</button>
+    <div class="thanks-check" aria-hidden="true">&#10003;</div>
+    <h2 id="thanks-title">Thank you for contacting us!</h2>
+    <p>We have received your details and will contact you soon.</p>
+  </div>
+</div>
+
+<div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" aria-hidden="true">
+  <button class="lightbox-close" type="button" aria-label="Close photo preview">&times;</button>
+  <div class="lightbox-stage">
+    <img class="lightbox-image" src="" alt="">
+  </div>
+  <div class="lightbox-controls" aria-label="Photo zoom controls">
+    <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+    <button type="button" data-zoom="reset" aria-label="Reset zoom">100%</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+  </div>
+</div>
 
 </div>
 
